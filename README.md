@@ -123,6 +123,8 @@ Issues and pull requests are welcome.
 - **Ask** a question or share an idea in [Discussions](https://github.com/juanpons/dromos/discussions).
 - **Report** with an issue. Say whether it is a bug, a defect in the specs or an enhancement, what
   you did, what dromos did, and what the specs say.
+- **Report a security problem** [privately](https://github.com/juanpons/dromos/security/advisories/new), not
+  in an issue.
 - **Change** the specs before the code. This project is spec-driven: an enhancement starts as a
   question, in an issue, then becomes functional and behaviour specs in [`specs/`](specs/), then
   tests, then code.
