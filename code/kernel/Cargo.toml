@@ -1,0 +1,18 @@
+[package]
+name = "dromos-kernel"
+edition.workspace = true
+version.workspace = true
+license.workspace = true
+
+[[bin]]
+name = "dromos-kernel"
+path = "src/main.rs"
+test = false
+bench = false
+
+[dependencies]
+dromos-abi = { path = "../abi" }
+
+[features]
+# The system call `test-seam` (FS-49). A release of dromos is built without it.
+test-seams = []

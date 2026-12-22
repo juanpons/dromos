@@ -1,0 +1,19 @@
+[workspace]
+resolver = "3"
+members = ["kernel", "abi", "unit", "test-units"]
+
+[workspace.package]
+edition = "2024"
+version = "0.0.1"
+license = "Apache-2.0"
+
+[profile.dev]
+panic = "abort"
+# A wrapped number is a mistake the kernel stops on, in every build (FS-59).
+overflow-checks = true
+
+[profile.release]
+panic = "abort"
+# A wrapped number is a mistake the kernel stops on, in every build (FS-59).
+overflow-checks = true
+debug = 1

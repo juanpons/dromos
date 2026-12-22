@@ -1,0 +1,8 @@
+[package]
+name = "dromos-test-units"
+edition.workspace = true
+version.workspace = true
+license.workspace = true
+
+[dependencies]
+dromos-unit = { path = "../unit" }

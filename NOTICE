@@ -1,0 +1,7 @@
+dromos
+Copyright 2026 the drome authors
+
+This product is licensed under the Apache License, Version 2.0 (see LICENSE).
+
+This repository carries no third-party material: the kernel and its test units are built from
+this repository's own crates alone.

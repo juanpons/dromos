@@ -1,0 +1,7 @@
+[build]
+target = "x86_64-unknown-none"
+
+# The kernel is linked at a fixed address (kernel/link.ld), so it is not position-independent:
+# QEMU's direct loader wants a plain executable, and the 32-bit entry code uses absolute addresses.
+[target.x86_64-unknown-none]
+rustflags = ["-C", "relocation-model=static"]

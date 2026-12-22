@@ -1,0 +1,10 @@
+[package]
+name = "dromos-abi"
+edition.workspace = true
+version.workspace = true
+license.workspace = true
+
+[lib]
+name = "abi"
+test = false
+bench = false

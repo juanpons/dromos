@@ -1,0 +1,13 @@
+[package]
+name = "dromos-unit"
+edition.workspace = true
+version.workspace = true
+license.workspace = true
+
+[lib]
+name = "unit"
+test = false
+bench = false
+
+[dependencies]
+dromos-abi = { path = "../abi" }

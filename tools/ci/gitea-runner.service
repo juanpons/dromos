@@ -1,0 +1,23 @@
+[Unit]
+Description=Gitea Actions runner of dromos (host mode, label dromos)
+After=network-online.target
+Wants=network-online.target
+# Not registered yet: nothing to run (register.sh).
+ConditionPathExists=/home/runner/runner/.runner
+
+[Service]
+User=runner
+Group=runner
+WorkingDirectory=/home/runner/runner
+Environment=PATH=/home/runner/.cargo/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
+# /dev is shared with the other distributions of the machine, where /dev/kvm is drome's stand-in
+# (build-image.sh). This service, and what it starts, sees the real one in its place: a mount in
+# the service's own namespace, which changes nothing in /dev.
+BindPaths=/var/lib/dromos-ci/kvm:/dev/kvm
+ExecStartPre=/bin/sh -c 'test "$(stat -c %%t:%%T /dev/kvm)" = a:e8 && test -w /dev/kvm'
+ExecStart=/usr/local/bin/gitea-runner -c /home/runner/runner/config.yaml daemon
+Restart=on-failure
+RestartSec=60
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,20 @@
+# The Gitea runner of dromos-ci. TLS is verified: the image trusts Gitea's own certificate.
+log:
+  level: info
+
+runner:
+  file: /home/runner/runner/.runner
+  # One job at a time: scenarios that measure time fail when two machines run at once.
+  capacity: 1
+  timeout: 2h
+  fetch_timeout: 30s
+  fetch_interval: 2s
+  # Host mode. A label of its own, never `linux`: that one takes drome's and academia's jobs.
+  labels:
+    - "dromos:host"
+
+cache:
+  enabled: false
+
+host:
+  workdir_parent: /home/runner/runner/work
