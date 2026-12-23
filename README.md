@@ -109,12 +109,14 @@ The [user guide](https://github.com/juanpons/dromos/wiki/Home) is this repositor
 | [drome](https://github.com/juanpons/drome) | Runs agentic work as a graph of models and programs, under budgets, checks and policies. |
 | [agora](https://github.com/juanpons/drome/tree/main/code/crates/agora) | Holds the conversations between agents, and with you. It ships with drome. |
 | [academia](https://github.com/juanpons/academia) | A tool that fine-tunes and pretrains small models. drome installs it to train models. |
+| [cronica](https://github.com/juanpons/cronica) | A tool that captures a Windows computer's screen, camera and microphone. drome installs it to let a job or an assistant take photos and recordings, and talk with the person there. |
 | [panorama](https://github.com/juanpons/panorama) | An Android app that lets a person holding a phone exchange photos, speech and texts with a job or an assistant. |
 | [piloto](https://github.com/juanpons/piloto) | A tool that pilots a Parrot Jumping Sumo mini-drone. drome installs it to let a job or an assistant drive the drone and see through its camera. |
 | **dromos** (this repository) | A research operating system for agents, on which drome's parts will run as separate services. |
 
-**agora**, **academia**, **panorama** and **piloto** are MCP servers. Each can also run on its own,
-outside **drome**, connected directly to your harness (Claude Code, Codex or any other MCP client).
+**agora**, **academia**, **cronica**, **panorama** and **piloto** are MCP servers. Each can also run on
+its own, outside **drome**, connected directly to your harness (Claude Code, Codex or any other MCP
+client).
 
 ## Community
 
